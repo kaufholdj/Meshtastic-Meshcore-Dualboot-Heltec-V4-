@@ -66,7 +66,7 @@ Without isolation, each firmware would see the other's incompatible filesystem f
 - USB-C cable
 - [esptool](https://github.com/espressif/esptool): `pip install esptool`
 
-Both MeshCore (Companion Radio BLE) and Meshtastic (v2.8.4.24904d0 alpha) firmware are included.
+Both MeshCore v1.19.0 (Companion Radio BLE, dual-boot BLE patches applied) and Meshtastic (v2.8.4.24904d0 alpha) firmware are included.
 
 ### Flash via esptool
 
